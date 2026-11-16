@@ -3,8 +3,8 @@
 ```text
                /\                  ┌──(TIROK㉿github)-[~]
               /  \                 └─$ fetch
-             /\   \                OS: Human 19.0
-            /      \               Languages: Go, Python, JavaScript
+             /\   \                OS: Human 20.0
+            /      \               Languages: Go, Python, JavaScript, C++
            /   ,,   \              Frameworks: Django, FastAPI, Next.js, Gin
           /   |  |  -\             Database: PostgreSQL, Redis
          /_-''    ''-_\            Editor: Neovim
